@@ -57,7 +57,7 @@ const themes = {
  najdi:{title:'نجدي',text:'صورتك الأصلية بالأحمر والأبيض والأسود والأخضر والبرتقالي، مستخدمة كما هي في الرئيسية وشاشة التوقف دون رسم بديل.',colors:['#c52129','#fff7e9','#231f20','#159446','#ef8529']},
 };
 const preview=document.getElementById('theme-preview');
-function updateThemeShot(){const img=document.getElementById('theme-shot');if(img){img.src='assets/theme-'+preview.dataset.theme+'-'+preview.dataset.scene+'.png?v=1361';img.alt=(preview.dataset.scene==='home'?'الرئيسية':'شاشة التوقف')+' · '+themes[preview.dataset.theme].title;}}
+function updateThemeShot(){const img=document.getElementById('theme-shot');if(img){img.src='assets/theme-'+preview.dataset.theme+'-'+preview.dataset.scene+'.png?v=1362';img.alt=(preview.dataset.scene==='home'?'الرئيسية':'شاشة التوقف')+' · '+themes[preview.dataset.theme].title;}}
 function chooseTheme(key){
  const theme=themes[key];if(!theme||!preview)return;
  preview.dataset.theme=key;updateThemeShot();
