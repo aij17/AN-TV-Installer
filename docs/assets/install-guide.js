@@ -57,7 +57,9 @@ const themes = {
  najdi:{title:'نجدي',text:'صورتك الأصلية بالأحمر والأبيض والأسود والأخضر والبرتقالي، مستخدمة كما هي في الرئيسية وشاشة التوقف دون رسم بديل.',colors:['#c52129','#fff7e9','#231f20','#159446','#ef8529']},
 };
 const preview=document.getElementById('theme-preview');
-function updateThemeShot(){const img=document.getElementById('theme-shot');if(img){img.src='assets/theme-'+preview.dataset.theme+'-'+preview.dataset.scene+'.png?v=1362';img.alt=(preview.dataset.scene==='home'?'الرئيسية':'شاشة التوقف')+' · '+themes[preview.dataset.theme].title;}}
+// fetch every theme shot up front, so switching theme or scene shows the new picture at once
+['lavender','najdi'].forEach(t=>['home','saver'].forEach(sc=>{const i=new Image();i.src='assets/theme-'+t+'-'+sc+'.jpg?v=1362';}));
+function updateThemeShot(){const img=document.getElementById('theme-shot');if(img){img.src='assets/theme-'+preview.dataset.theme+'-'+preview.dataset.scene+'.jpg?v=1362';img.alt=(preview.dataset.scene==='home'?'الرئيسية':'شاشة التوقف')+' · '+themes[preview.dataset.theme].title;}}
 function chooseTheme(key){
  const theme=themes[key];if(!theme||!preview)return;
  preview.dataset.theme=key;updateThemeShot();

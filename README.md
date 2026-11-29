@@ -6,7 +6,7 @@
 
 <p align="center"><a href="https://aij17.github.io/AN-TV-Installer/"><b>صفحة الشرح والتحميل</b></a> · رمز Downloader: <b>1982161</b> · <a href="https://github.com/aij17/AN-TV-Installer/releases/latest/download/AN-TV.apk">تحميل أحدث إصدار</a></p>
 
-<p align="center"><img src="docs/assets/current-home.png" alt="الصفحة الرئيسية في AN TV" width="100%"></p>
+<p align="center"><img src="docs/assets/current-home.jpg" alt="الصفحة الرئيسية في AN TV" width="100%"></p>
 
 <div dir="rtl">
 
@@ -62,7 +62,7 @@
 - **طمأنينة:** التلاوات والإذاعات داخل التطبيق.
 - **الثيمات:** الخزامى ونجدي، بنقش متصل في الرئيسية وشاشة التوقف.
 
-<p align="center"><img src="docs/assets/current-saver.png" alt="شاشة توقف AN TV" width="100%"></p>
+<p align="center"><img src="docs/assets/current-saver.jpg" alt="شاشة توقف AN TV" width="100%"></p>
 
 ## الملفات والمصادر
 - هذا المستودع للشرح والتحميل. كود AN TV في مستودع خاص.
