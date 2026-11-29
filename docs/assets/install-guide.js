@@ -59,7 +59,7 @@ const themes = {
 const preview=document.getElementById('theme-preview');
 // fetch every theme shot up front, so switching theme or scene shows the new picture at once
 ['lavender','najdi'].forEach(t=>['home','saver'].forEach(sc=>{const i=new Image();i.src='assets/theme-'+t+'-'+sc+'.jpg?v=1362';}));
-function updateThemeShot(){const img=document.getElementById('theme-shot');if(img){img.src='assets/theme-'+preview.dataset.theme+'-'+preview.dataset.scene+'.jpg?v=1362';img.alt=(preview.dataset.scene==='home'?'الرئيسية':'شاشة التوقف')+' · '+themes[preview.dataset.theme].title;}}
+function updateThemeShot(){const img=document.getElementById('theme-shot');if(img){const next='assets/theme-'+preview.dataset.theme+'-'+preview.dataset.scene+'.jpg?v=1362';if(!img.src.endsWith(next)){img.style.transition='opacity .2s';img.style.opacity='.35';img.onload=img.onerror=()=>{img.style.opacity='1'};}img.src='assets/theme-'+preview.dataset.theme+'-'+preview.dataset.scene+'.jpg?v=1362';img.alt=(preview.dataset.scene==='home'?'الرئيسية':'شاشة التوقف')+' · '+themes[preview.dataset.theme].title;}}
 function chooseTheme(key){
  const theme=themes[key];if(!theme||!preview)return;
  preview.dataset.theme=key;updateThemeShot();
