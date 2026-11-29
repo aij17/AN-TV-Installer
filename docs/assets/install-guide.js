@@ -53,8 +53,8 @@ chooseMethod(methodLinks.some(a=>a.dataset.method===location.hash.slice(1)) ? lo
 if(!methodLinks.some(a=>a.getAttribute('aria-selected')==='true'&&!document.getElementById(a.dataset.method).hidden))chooseMethod('install-tv');
 followHash();addEventListener('hashchange',followHash);
 const themes = {
- lavender:{title:'الخزامى',text:'زجاج بنفسجي هادئ ونقش نباتي مفرّغ بلون الخزامى الموحد، بفراغات متناسقة دون خطوط.',colors:['#8a6bd0','#eee7f8','#c6a6e8','#30243d']},
- najdi:{title:'نجدي',text:'صورتك الأصلية بالأحمر والأبيض والأسود والأخضر والبرتقالي، مستخدمة كما هي في الرئيسية وشاشة التوقف دون رسم بديل.',colors:['#c52129','#fff7e9','#231f20','#159446','#ef8529']},
+ lavender:{title:'الخزامى',text:'زجاج بنفسجي هادئ وحزام سدو متصل بلون الخزامى: معيّنات متلاصقة بين خطين، في الرئيسية وشاشة التوقف.',colors:['#8a6bd0','#eee7f8','#c6a6e8','#30243d']},
+ najdi:{title:'نجدي',text:'نقش نجدي بألوانه الأصلية: الأحمر والأبيض والأسود والأخضر والبرتقالي، متصل في الرئيسية وشاشة التوقف.',colors:['#c52129','#fff7e9','#231f20','#159446','#ef8529']},
 };
 const preview=document.getElementById('theme-preview');
 // fetch every theme shot up front, so switching theme or scene shows the new picture at once
