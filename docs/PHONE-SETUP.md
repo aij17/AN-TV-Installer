@@ -11,8 +11,7 @@ pkg update && pkg install android-tools curl
 ## أندرويد: تثبيت AN TV
 
 ```sh
-printf 'TV IP (example 192.168.0.20): '
-IFS= read -r AN_TV_IP
+AN_TV_IP=192.168.0.20
 AN_TV_TARGET="${AN_TV_IP}:5555"
 adb connect "$AN_TV_TARGET" &&
 adb -s "$AN_TV_TARGET" get-state &&
@@ -30,8 +29,7 @@ apk update && apk add curl android-tools && command -v adb
 ## آيفون: لا تنفّذ إلا بعد توفر adb
 
 ```sh
-printf 'TV IP (example 192.168.0.20): '
-IFS= read -r AN_TV_IP
+AN_TV_IP=192.168.0.20
 AN_TV_TARGET="${AN_TV_IP}:5555"
 adb connect "$AN_TV_TARGET" &&
 adb -s "$AN_TV_TARGET" get-state &&
@@ -44,8 +42,7 @@ adb -s "$AN_TV_TARGET" shell am start -n com.antv.tv/com.antv.setup.SetupActivit
 
 ```sh
 export PATH="$PWD:$PATH"
-printf 'TV IP (example 192.168.0.20): '
-IFS= read -r AN_TV_IP
+AN_TV_IP=192.168.0.20
 AN_TV_TARGET="${AN_TV_IP}:5555"
 adb connect "$AN_TV_TARGET" &&
 adb -s "$AN_TV_TARGET" get-state &&
@@ -59,7 +56,7 @@ adb -s "$AN_TV_TARGET" shell am start -n com.antv.tv/com.antv.setup.SetupActivit
 ```powershell
 $anTvAdb = Join-Path (Get-Location) 'adb.exe'
 if (!(Test-Path $anTvAdb)) { throw 'Open PowerShell inside platform-tools first.' }
-$anTvIp = Read-Host 'TV IP (example 192.168.0.20)'
+$anTvIp = '192.168.0.20'
 $anTvTarget = "$($anTvIp):5555"
 & $anTvAdb connect $anTvTarget
 & $anTvAdb -s $anTvTarget get-state
@@ -73,16 +70,14 @@ if ($LASTEXITCODE -ne 0) { throw 'Installation failed; stop here.' }
 ## الاقتران اللاسلكي: أندرويد أو ماك ولينكس
 
 ```sh
-printf 'Pair address (IP:pair-port): '
-IFS= read -r AN_TV_PAIR
+AN_TV_PAIR=192.168.0.20:37099
+AN_TV_CONNECT=192.168.0.20:41235
 adb pair "$AN_TV_PAIR" &&
-printf 'Connect address (IP:connect-port): ' &&
-IFS= read -r AN_TV_CONNECT &&
 adb connect "$AN_TV_CONNECT" &&
 adb -s "$AN_TV_CONNECT" tcpip 5555
 ```
 
-أدخل عنوان IP فقط عند TV IP. للاتصال اللاسلكي أدخل IP:منفذ الاقتران ثم رمزه، وبعده IP:منفذ الاتصال. بعد نجاح tcpip 5555 نفذ أوامر التثبيت المباشر.
+غيّر 192.168.0.20 إلى عنوان تلفزيونك فقط، بدون منفذ. للاقتران اللاسلكي غيّر AN_TV_PAIR إلى العنوان:منفذ الاقتران، وAN_TV_CONNECT إلى العنوان:منفذ الاتصال كما يعرضها التلفزيون، ثم أدخل رمز الاقتران عند طلبه. بعد نجاح tcpip 5555 نفذ أوامر التثبيت المباشر.
 
 الروابط الرسمية: [Termux](https://f-droid.org/packages/com.termux/) · [iSH](https://ish.app/) · [Platform Tools](https://developer.android.com/tools/releases/platform-tools) · [LocalSend](https://localsend.org/download).
 

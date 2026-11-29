@@ -15,3 +15,6 @@
 
 /* Thmanyah Serif Text for reading, Serif Display Bold for headings, as in the app; Arabic takes no letter-spacing */
 h1,h2,h3,.eyebrow{font-family:ThmanyahDisplay,Thmanyah,serif;font-weight:700}
+
+/* the part of a command the reader changes: their TV address */
+pre mark.edit{background:#ffe08a;color:#3b2a00;font-weight:700;border-radius:4px;padding:0 3px;box-shadow:0 0 0 1px #e0b84a}
