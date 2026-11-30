@@ -81,6 +81,6 @@ const requestedTheme=new URLSearchParams(location.search).get('theme');
 chooseTheme(Object.prototype.hasOwnProperty.call(themes,requestedTheme) ? requestedTheme : 'lavender');
 
 // «التراجع والحذف» stays folded; the menu link (or arriving with #remove) opens it
-function openRemoveFold(){const d=document.getElementById('remove-fold');if(d&&location.hash==='#remove')d.open=true;}
-document.querySelectorAll('a[href="#remove"]').forEach(a=>a.addEventListener('click',()=>{const d=document.getElementById('remove-fold');if(d)d.open=true;}));
+function openRemoveFold(){const d=document.getElementById('remove');if(d&&location.hash==='#remove')d.open=true;}
+document.querySelectorAll('a[href="#remove"]').forEach(a=>a.addEventListener('click',()=>{const d=document.getElementById('remove');if(d)d.open=true;}));
 window.addEventListener('hashchange',openRemoveFold);openRemoveFold();
