@@ -18,3 +18,7 @@ h1,h2,h3,.eyebrow{font-family:ThmanyahDisplay,Thmanyah,serif;font-weight:700}
 
 /* the part of a command the reader changes: their TV address */
 pre mark.edit{background:#ffe08a;color:#3b2a00;font-weight:700;border-radius:4px;padding:0 3px;box-shadow:0 0 0 1px #e0b84a}
+
+/* the real screenshot fills its TV frame exactly: the picture sets the height, no light letterbox */
+.real-theme-preview{aspect-ratio:auto;background:#0d0a12;line-height:0}
+.real-theme-preview>img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
