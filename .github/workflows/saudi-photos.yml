@@ -1,0 +1,41 @@
+name: Weekly Saudi photos
+
+# Adds up to 12 new Saudi landscapes from Unsplash each week to docs/photos/saudi.json (served by GitHub Pages);
+# AN TV's home screen and screensaver pick them up by themselves. Photos showing a person are dropped
+# (description words, then a YOLO person detector). Needs the UNSPLASH_ACCESS_KEY repository secret.
+on:
+  schedule:
+    - cron: '0 3 * * 5'   # Fridays 06:00 Riyadh time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: saudi-photos
+
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Person detector
+        run: pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch torchvision ultralytics pillow
+      - name: Find new photos
+        env:
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+        run: |
+          if [ -z "$UNSPLASH_ACCESS_KEY" ]; then echo "::error::UNSPLASH_ACCESS_KEY secret is not set in this repository"; exit 1; fi
+          python tools/saudi_photos.py
+      - name: Publish the feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/photos
+          git diff --cached --quiet && { echo "No change"; exit 0; }
+          git commit -qm "Weekly Saudi photos"
+          git push
