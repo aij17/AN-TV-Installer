@@ -78,6 +78,8 @@ def main():
             rejected.add(p["id"]); print("person seen:", p["id"], len(people)); continue
         small = img.resize((64, 36)).convert("L")
         light = sum(small.getdata()) / (64 * 36 * 255)
+        if light < 0.15:   # night shots that show as a black screen on a TV
+            rejected.add(p["id"]); print("too dark:", p["id"], round(light, 2)); continue
         try:
             get(p["links"]["download_location"])   # Unsplash counts the use of the photo
         except Exception as e:

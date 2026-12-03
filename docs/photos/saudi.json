@@ -2,24 +2,6 @@
  "updated": "2026-12-03T03:00:13+00:00",
  "photos": [
   {
-   "id": "YeLs9lJDx9M",
-   "url": "https://images.unsplash.com/photo-1682686580036-b5e25932ce9a?ixid=M3wxMTUxNjY4fDB8MXxzZWFyY2h8MTl8fFNhdWRpJTIwQXJhYmlhJTIwbGFuZHNjYXBlfGVufDF8MHx8fDE3OTYyNjY3MjV8MA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&crop=entropy&fm=jpg&q=80",
-   "c": "NEOM",
-   "full": "NEOM · Unsplash",
-   "source": "https://unsplash.com/photos/an-aerial-view-of-a-desert-at-sunset-YeLs9lJDx9M?utm_source=an_tv&utm_medium=referral",
-   "d": 0.82,
-   "added": "2026-12-03"
-  },
-  {
-   "id": "Z6YxSbcIXT0",
-   "url": "https://images.unsplash.com/photo-1682687219573-3fd75f982217?ixid=M3wxMTUxNjY4fDB8MXxzZWFyY2h8NHx8U2F1ZGklMjBBcmFiaWElMjBsYW5kc2NhcGV8ZW58MXwwfHx8MTc5NjI2NjcyNXww&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&crop=entropy&fm=jpg&q=80",
-   "c": "NEOM",
-   "full": "NEOM · Unsplash",
-   "source": "https://unsplash.com/photos/an-aerial-view-of-a-desert-with-rocks-and-sand-Z6YxSbcIXT0?utm_source=an_tv&utm_medium=referral",
-   "d": 0.74,
-   "added": "2026-12-03"
-  },
-  {
    "id": "R1gC_gJaJ14",
    "url": "https://images.unsplash.com/photo-1609151712779-4f86b3de7308?ixid=M3wxMTUxNjY4fDB8MXxzZWFyY2h8NXx8QWxVbGF8ZW58MXwwfHx8MTc5NjI2NjcyMnww&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&crop=entropy&fm=jpg&q=80",
    "c": "M K",
@@ -71,15 +53,6 @@
    "full": "Jeremiah Del Mar · Unsplash",
    "source": "https://unsplash.com/photos/a-desert-landscape-with-sand-dunes-and-mountains-in-the-background-K-NlaXICAbc?utm_source=an_tv&utm_medium=referral",
    "d": 0.82,
-   "added": "2026-12-03"
-  },
-  {
-   "id": "wcYBrB3BtyU",
-   "url": "https://images.unsplash.com/photo-1593764343398-d986e1d97ad6?ixid=M3wxMTUxNjY4fDB8MXxzZWFyY2h8MzN8fEFsVWxhfGVufDF8MHx8fDE3OTYyNjY3MjN8MA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&crop=entropy&fm=jpg&q=80",
-   "c": "Abdulla Dhahri",
-   "full": "Abdulla Dhahri · Unsplash",
-   "source": "https://unsplash.com/photos/white-tent-in-the-middle-of-a-desert-wcYBrB3BtyU?utm_source=an_tv&utm_medium=referral",
-   "d": 1.0,
    "added": "2026-12-03"
   },
   {
