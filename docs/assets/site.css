@@ -32,3 +32,6 @@ pre mark.edit{background:#ffe08a;color:#3b2a00;font-weight:700;border-radius:4px
 
 .help-fold .remove-body{margin-top:18px;padding-top:18px;border-top:1px solid #e7dff2}
 .help-fold .remove-body>h4{margin-bottom:8px}
+
+.showcase{display:grid;gap:34px}.showcase article{display:grid;grid-template-columns:1.35fr 1fr;gap:38px;align-items:center}.showcase article:nth-child(even){grid-template-columns:1fr 1.35fr}.showcase article:nth-child(even)>img{order:2}.showcase img{display:block;width:100%;border-radius:18px;border:1px solid var(--line);box-shadow:0 18px 45px #30283b1c}.showcase article.phone{grid-template-columns:1fr 1.35fr}.showcase article.phone>img{order:2;width:min(300px,100%);justify-self:center;border-radius:28px;border:6px solid #2b2238}.showcase span{font-size:13px;font-weight:700;color:var(--purple)}.showcase h3{font-size:clamp(22px,2.4vw,30px);margin:6px 0 10px}.showcase p{font-size:16px;color:var(--muted);line-height:1.95;margin:0}
+@media(max-width:760px){.showcase{gap:30px}.showcase article,.showcase article:nth-child(even),.showcase article.phone{grid-template-columns:1fr;gap:14px}.showcase article>img,.showcase article:nth-child(even)>img,.showcase article.phone>img{order:0}.showcase p{font-size:15px}}
