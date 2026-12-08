@@ -88,3 +88,12 @@ pre mark.edit{background:#ffe08a;color:#3b2a00;font-weight:700;border-radius:4px
 .acc-2 details:nth-child(-n+2){margin-top:12px}
 .acc-2{column-gap:14px}
 @media(max-width:760px){.acc details{padding:0 16px}}
+/* phone header: the name on its own line, the links in one row that scrolls sideways */
+@media(max-width:760px){
+.top{flex-wrap:wrap;min-height:0;padding:10px 0 8px;gap:8px}
+.brand{white-space:nowrap;font-size:21px}
+.top nav{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;gap:8px;padding:2px 0 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.top nav::-webkit-scrollbar{display:none}
+.top nav>a,.top nav>a:first-child,.top nav>a:nth-child(3){display:inline-flex;flex:none;white-space:nowrap;font-size:14px;padding:7px 13px;border-radius:99px;background:#fff;border:1px solid var(--line);color:var(--text)}
+.top nav .nav-download{order:-1;font-size:14px;padding:7px 13px;border-color:transparent}
+}
