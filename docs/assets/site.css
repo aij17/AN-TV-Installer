@@ -35,3 +35,23 @@ pre mark.edit{background:#ffe08a;color:#3b2a00;font-weight:700;border-radius:4px
 
 .showcase{display:grid;gap:34px}.showcase article{display:grid;grid-template-columns:1.35fr 1fr;gap:38px;align-items:center}.showcase article:nth-child(even){grid-template-columns:1fr 1.35fr}.showcase article:nth-child(even)>img{order:2}.showcase img{display:block;width:100%;border-radius:18px;border:1px solid var(--line);box-shadow:0 18px 45px #30283b1c}.showcase article.phone{grid-template-columns:1fr 1.35fr}.showcase article.phone>img{order:2;width:min(300px,100%);justify-self:center;border-radius:28px;border:6px solid #2b2238}.showcase span{font-size:13px;font-weight:700;color:var(--purple)}.showcase h3{font-size:clamp(22px,2.4vw,30px);margin:6px 0 10px}.showcase p{font-size:16px;color:var(--muted);line-height:1.95;margin:0}
 @media(max-width:760px){.showcase{gap:30px}.showcase article,.showcase article:nth-child(even),.showcase article.phone{grid-template-columns:1fr;gap:14px}.showcase article>img,.showcase article:nth-child(even)>img,.showcase article.phone>img{order:0}.showcase p{font-size:15px}}
+
+.games-hero{display:grid;grid-template-columns:1.7fr 1fr;gap:34px;align-items:center;margin-bottom:34px}
+.games-hero img{display:block;width:100%;border-radius:18px;border:1px solid var(--line);box-shadow:0 18px 45px #30283b1c}
+.games-hero ul{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.games-hero li{font-size:15px;color:var(--muted);line-height:1.8;border-top:1px solid #d8cce7;padding-top:14px}
+.games-hero b{display:block;font-size:18px;color:var(--text);margin-bottom:2px}
+.games-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.games-grid article{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.games-grid img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#1d1530}
+.games-grid div{padding:14px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.games-grid h3{font-size:19px;margin:0}
+.games-grid p{font-size:14.5px;color:var(--muted);line-height:1.8;margin:0;flex:1}
+.games-grid span{align-self:flex-start;font-size:12px;font-weight:700;color:var(--purple);background:var(--lavender);border-radius:99px;padding:3px 10px}
+.games-more{margin-top:34px}
+.games-more h3{font-size:22px;margin:0 0 14px}
+.games-more ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.games-more li{font-size:14px;background:var(--surface);border:1px solid var(--line);border-radius:99px;padding:6px 14px}
+.games-more li.etc{background:var(--lavender);color:var(--purple);font-weight:700}
+@media(max-width:1050px){.games-grid{grid-template-columns:1fr 1fr}.games-hero{grid-template-columns:1fr}}
+@media(max-width:760px){.games-grid{grid-template-columns:1fr;gap:18px}}
