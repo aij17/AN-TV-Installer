@@ -117,3 +117,6 @@ header.open .top nav{display:flex;animation:accin .2s ease}
 .top nav>a:active,.top nav>a:hover{background:var(--lavender)}
 .top nav .nav-download{display:none}
 }
+.wifi-note{margin-top:10px;font-size:15px;color:var(--text);background:var(--lavender);border-radius:12px;padding:10px 14px;line-height:1.8}
+.wifi-note b{color:var(--purple)}
+.heading-side{max-width:420px}.heading-side>p:first-child{color:var(--muted);font-size:15px;margin:0}@media(max-width:760px){.heading-side{max-width:none}}
