@@ -120,3 +120,6 @@ header.open .top nav{display:flex;animation:accin .2s ease}
 .wifi-note{margin-top:10px;font-size:15px;color:var(--text);background:var(--lavender);border-radius:12px;padding:10px 14px;line-height:1.8}
 .wifi-note b{color:var(--purple)}
 .heading-side{max-width:420px}.heading-side>p:first-child{color:var(--muted);font-size:15px;margin:0}@media(max-width:760px){.heading-side{max-width:none}}
+
+.games-all h4{margin:18px 0 10px;font-size:17px;color:var(--text)}
+.games-all h4:first-child{margin-top:0}
