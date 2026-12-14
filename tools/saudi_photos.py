@@ -26,6 +26,10 @@ QUERIES = ["AlUla", "Saudi Arabia landscape", "Saudi Arabia desert", "Hisma dese
            "Edge of the World Riyadh", "Saudi Arabia night sky", "Hegra", "Saudi Arabia wildlife"]
 PER_WEEK = 12        # new photos added per run at most
 KEEP = 120           # the feed keeps the newest this many
+# never a church or a cross (nor other worship buildings and statues), in the description or the photo's tags
+CHURCH = re.compile(r"\b(church|churches|chapel|cathedral|basilica|monastery|abbey|convent|cross|crosses|crucifix|"
+                    r"christian|christianity|catholic|orthodox|saint|jesus|christ|madonna|cemetery|grave|tomb|"
+                    r"temple|buddha|buddhist|pagoda|stupa|hindu|idol|statue|sculpture|coin|money|currency)\b", re.I)
 PEOPLE = re.compile(r"\b(person|people|man|men|woman|women|boy|girl|child|children|kid|crowd|portrait|selfie|"
                     r"tourist|hiker|climber|diver|swimmer|couple|family|rider|wearing|standing|sitting|walking)\b", re.I)
 
@@ -67,6 +71,9 @@ def main():
         if len(added) >= PER_WEEK:
             break
         text = " ".join(filter(None, [p.get("alt_description"), p.get("description")]))
+        tags = " ".join(t.get("title", "") for t in (p.get("tags") or []) if isinstance(t, dict))
+        if CHURCH.search(text + " " + tags):
+            rejected.add(p["id"]); print("church/cross:", p["id"], text[:80]); continue
         if PEOPLE.search(text):
             rejected.add(p["id"]); print("people in description:", p["id"], text[:80]); continue
         try:
