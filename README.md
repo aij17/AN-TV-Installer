@@ -5,9 +5,9 @@
 <p align="center"><b>واجهة عربية وشاشة توقف لتلفزيونات Android TV وGoogle TV</b><br>الصلاة والأذان، القرآن الكريم مباشرة، التلاوات، الأذكار، الطقس، وألعاب للعائلة. بخط ثمانية.</p>
 
 <p align="center">
-<a href="https://github.com/aij17/AN-TV-Installer/releases/latest"><img alt="أحدث إصدار" src="https://img.shields.io/github/v/release/aij17/AN-TV-Installer?label=%D8%A3%D8%AD%D8%AF%D8%AB%20%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1&color=7b5ea7"></a>
+<a href="https://github.com/aij17/AN-TV-Installer/releases/latest"><img alt="أحدث إصدار" src="https://img.shields.io/github/v/release/aij17/AN-TV-Installer?label=release&color=7b5ea7"></a>
 <img alt="Android TV" src="https://img.shields.io/badge/Android%20TV%20%C2%B7%20Google%20TV-7%2B-3ddc84">
-<img alt="مجاني" src="https://img.shields.io/badge/%D9%85%D8%AC%D8%A7%D9%86%D9%8A-%D8%A8%D8%AF%D9%88%D9%86%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-c9a227">
+<img alt="مجاني" src="https://img.shields.io/badge/free-no%20ads-c9a227">
 </p>
 
 <p align="center">
